@@ -1,0 +1,69 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# === Node ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# === Build ===
+dist/
+dist-ssr/
+vite.config.ts.timestamp*
+
+# === Environment variables ===
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*.local
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Logs ===
+logs/
+*.log
+*.tmp
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Optional cache folders ===
+.cache/
+.vite/
+.eslintcache
+.stylelintcache
+
+# === Tests ===
+coverage/
